@@ -18,6 +18,7 @@ Cloning a repository.
 ![Picture4](https://user-images.githubusercontent.com/31966604/151645929-05151097-8d25-4654-ac16-972cc2877c38.jpg)
 
 Directories source and documentation are created.
+
 ![Picture4 1](https://user-images.githubusercontent.com/31966604/151645924-d546e6e3-b046-4bbb-a6df-a152665d5409.JPG)
 
 ![Picture4 2](https://user-images.githubusercontent.com/31966604/151645925-8422112c-a811-4e5a-8c1e-29bc031731d5.JPG)
@@ -47,6 +48,7 @@ Switching to first branch from main branch
 
 Pushing Updated code to first branch
 ![Picture10](https://user-images.githubusercontent.com/31966604/151646690-36d51a52-15f0-493b-987e-23e55e25318b.jpg)
+
 Creating a pull request from main branch
 ![Picture11](https://user-images.githubusercontent.com/31966604/151646691-d9f35a32-17ee-4758-a617-e39993256c7b.jpg)
 
