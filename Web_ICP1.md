@@ -1,9 +1,10 @@
 Welcome to the WebIcp1 wiki!
 
-Group:11
+Group No:11
+
 Name: G Mani Sai (16307996) , V Sai Saranya (16307521)
  
-
+ICP1
 
 1. We have installed Visual studio code and enabled git by clicking on File -> Preferences -> Settings -> Enable Git
 
