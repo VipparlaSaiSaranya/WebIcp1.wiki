@@ -23,15 +23,17 @@ Directories source and documentation are created.
 
 ![Picture4 2](https://user-images.githubusercontent.com/31966604/151645925-8422112c-a811-4e5a-8c1e-29bc031731d5.JPG)
 
+
 Syncing them to remote repository
 ![Picture4 3](https://user-images.githubusercontent.com/31966604/151645926-400b292a-2d25-427b-ace7-9f955395d97c.JPG)
 
 ![Picture4 4](https://user-images.githubusercontent.com/31966604/151645927-6c2cdc9b-59e7-4638-8781-d6f24d36cc96.JPG)
 
 4. Created a HTML file: index.html
-![Picture5](https://user-images.githubusercontent.com/31966604/151645930-ac071a57-4c8b-4231-a849-fa648596aa3f.jpg)
 
 ![Picture6](https://user-images.githubusercontent.com/31966604/151645931-0d2bd6e2-c37e-4ecd-8891-97182b4f519b.jpg)
+
+![Picture7](https://user-images.githubusercontent.com/31966604/151646687-271c6070-c051-4afa-a32b-cd2a53a617b0.jpg)
 
 5. Readme file
 ![readme](https://user-images.githubusercontent.com/31966604/151645946-7de67e32-5716-4357-aab3-9e79671d6276.JPG)
@@ -41,6 +43,9 @@ Syncing them to remote repository
 Explanation:
 
 7. Creating 1st branch from master
+
+![Picture5](https://user-images.githubusercontent.com/31966604/151645930-ac071a57-4c8b-4231-a849-fa648596aa3f.jpg)
+
 ![Picture8](https://user-images.githubusercontent.com/31966604/151646688-c58ca703-aa66-4eff-93c8-779c7affca6c.jpg)
 
 Switching to first branch from main branch
@@ -69,7 +74,6 @@ Description:
 
 GIT commit and push 
 
-![Picture7](https://user-images.githubusercontent.com/31966604/151646687-271c6070-c051-4afa-a32b-cd2a53a617b0.jpg)
 
 10. Forking
 
