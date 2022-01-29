@@ -46,8 +46,6 @@ Explanation:
 
 ![Picture5](https://user-images.githubusercontent.com/31966604/151645930-ac071a57-4c8b-4231-a849-fa648596aa3f.jpg)
 
-![Picture8](https://user-images.githubusercontent.com/31966604/151646688-c58ca703-aa66-4eff-93c8-779c7affca6c.jpg)
-
 
 ![Picture9](https://user-images.githubusercontent.com/31966604/151646689-d3b8fd85-b529-4c5a-adf9-9b068ee6802b.jpg)
 
@@ -82,7 +80,9 @@ Description:
 
 GIT commit and push 
 
-![Picture7](https://user-images.githubusercontent.com/31966604/151646687-271c6070-c051-4afa-a32b-cd2a53a617b0.jpg)
+
+![Picture8](https://user-images.githubusercontent.com/31966604/151646688-c58ca703-aa66-4eff-93c8-779c7affca6c.jpg)
+
 
 10. Forking
 
