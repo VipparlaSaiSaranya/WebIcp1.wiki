@@ -63,9 +63,10 @@ Pushing Updated code to first branch
 Creating a pull request from main branch
 ![Picture12](https://user-images.githubusercontent.com/31966604/151646693-26a02b47-7e76-432b-a132-417f031d672d.jpg)
 
+![Picture13](https://user-images.githubusercontent.com/31966604/151646694-e373d184-a1a6-4bf6-8dfa-69065b6ca3b4.jpg)
+
 Pull Request successfully merged
 
-![Picture13](https://user-images.githubusercontent.com/31966604/151646694-e373d184-a1a6-4bf6-8dfa-69065b6ca3b4.jpg)
 ![Picture14](https://user-images.githubusercontent.com/31966604/151646696-b23c7f81-ed5c-461c-992e-62522fe04ff2.jpg)
 
 8. Creating Issue
