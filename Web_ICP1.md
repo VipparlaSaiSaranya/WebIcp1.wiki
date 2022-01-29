@@ -48,15 +48,19 @@ Explanation:
 
 ![Picture8](https://user-images.githubusercontent.com/31966604/151646688-c58ca703-aa66-4eff-93c8-779c7affca6c.jpg)
 
-Switching to first branch from main branch
+
 ![Picture9](https://user-images.githubusercontent.com/31966604/151646689-d3b8fd85-b529-4c5a-adf9-9b068ee6802b.jpg)
 
-Pushing Updated code to first branch
+Switching to first branch from main branch
+
 ![Picture10](https://user-images.githubusercontent.com/31966604/151646690-36d51a52-15f0-493b-987e-23e55e25318b.jpg)
 
-Creating a pull request from main branch
+
+Pushing Updated code to first branch
+
 ![Picture11](https://user-images.githubusercontent.com/31966604/151646691-d9f35a32-17ee-4758-a617-e39993256c7b.jpg)
 
+Creating a pull request from main branch
 ![Picture12](https://user-images.githubusercontent.com/31966604/151646693-26a02b47-7e76-432b-a132-417f031d672d.jpg)
 
 Pull Request successfully merged
