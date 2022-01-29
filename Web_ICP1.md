@@ -40,7 +40,8 @@ Syncing them to remote repository
 
 6. Wiki
 ![Wiki](https://user-images.githubusercontent.com/31966604/151646281-66ab4e28-a96c-4082-93a1-bd5f70fd5731.JPG)
-Explanation:
+
+Explanation: We have installed Visual studio code in our local machine and used git to pull push and commit changes by creating a github account online. We have also created a local repository and synced it to remote repo. We have created a branch in that repo and make a pull request & created an issue. Now synced all those folders with remote repository and used fork for existing repository.
 
 7. Creating 1st branch from master
 
