@@ -69,9 +69,12 @@ Pull Request successfully merged
 
 ![Picture14](https://user-images.githubusercontent.com/31966604/151646696-b23c7f81-ed5c-461c-992e-62522fe04ff2.jpg)
 
+![Picture15](https://user-images.githubusercontent.com/31966604/151646697-51d3e14e-4090-4065-8d85-68eabf8be794.jpg)
+
+
 8. Creating Issue
 
-![Picture15](https://user-images.githubusercontent.com/31966604/151646697-51d3e14e-4090-4065-8d85-68eabf8be794.jpg)
+![Picture16](https://user-images.githubusercontent.com/31966604/151646698-43c732a4-6e32-4ab9-9817-67feea48b883.jpg)
 
 Description:
 
@@ -79,10 +82,10 @@ Description:
 
 GIT commit and push 
 
+![Picture7](https://user-images.githubusercontent.com/31966604/151646687-271c6070-c051-4afa-a32b-cd2a53a617b0.jpg)
 
 10. Forking
 
-![Picture16](https://user-images.githubusercontent.com/31966604/151646698-43c732a4-6e32-4ab9-9817-67feea48b883.jpg)
 ![Picture17](https://user-images.githubusercontent.com/31966604/151646699-3d3f525b-9163-49d0-8c25-ede9f7c45516.jpg)
 ![Picture18](https://user-images.githubusercontent.com/31966604/151646700-cb77f536-be87-4676-bf0d-0c69fed7ef94.jpg)
 
