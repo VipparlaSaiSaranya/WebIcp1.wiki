@@ -38,3 +38,34 @@ Syncing them to remote repository
 ![Wiki](https://user-images.githubusercontent.com/31966604/151646281-66ab4e28-a96c-4082-93a1-bd5f70fd5731.JPG)
 Explanation:
 
+7. Creating 1st branch from master
+![Picture8](https://user-images.githubusercontent.com/31966604/151646688-c58ca703-aa66-4eff-93c8-779c7affca6c.jpg)
+
+Switching to first branch from main branch
+![Picture9](https://user-images.githubusercontent.com/31966604/151646689-d3b8fd85-b529-4c5a-adf9-9b068ee6802b.jpg)
+
+Pushing Updated code to first branch
+![Picture10](https://user-images.githubusercontent.com/31966604/151646690-36d51a52-15f0-493b-987e-23e55e25318b.jpg)
+Creating a pull request from main branch
+![Picture11](https://user-images.githubusercontent.com/31966604/151646691-d9f35a32-17ee-4758-a617-e39993256c7b.jpg)
+
+![Picture12](https://user-images.githubusercontent.com/31966604/151646693-26a02b47-7e76-432b-a132-417f031d672d.jpg)
+Pull Request successfully merged
+
+![Picture13](https://user-images.githubusercontent.com/31966604/151646694-e373d184-a1a6-4bf6-8dfa-69065b6ca3b4.jpg)
+![Picture14](https://user-images.githubusercontent.com/31966604/151646696-b23c7f81-ed5c-461c-992e-62522fe04ff2.jpg)
+
+8. Creating Issue
+![Picture15](https://user-images.githubusercontent.com/31966604/151646697-51d3e14e-4090-4065-8d85-68eabf8be794.jpg)
+
+Description:
+
+9. Sync both local repositories with the source and documentation folders with the remote repository
+GIT commit and push 
+![Picture7](https://user-images.githubusercontent.com/31966604/151646687-271c6070-c051-4afa-a32b-cd2a53a617b0.jpg)
+
+10. Forking
+![Picture16](https://user-images.githubusercontent.com/31966604/151646698-43c732a4-6e32-4ab9-9817-67feea48b883.jpg)
+![Picture17](https://user-images.githubusercontent.com/31966604/151646699-3d3f525b-9163-49d0-8c25-ede9f7c45516.jpg)
+![Picture18](https://user-images.githubusercontent.com/31966604/151646700-cb77f536-be87-4676-bf0d-0c69fed7ef94.jpg)
+
