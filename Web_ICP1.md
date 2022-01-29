@@ -12,6 +12,7 @@ Welcome to the WebIcp1 wiki!
 ![Picture2](https://user-images.githubusercontent.com/31966604/151645922-5e45d551-08ba-44c1-bdc0-74a5d4cc3c42.jpg)
 
 Cloning a repository.
+
 ![Picture3](https://user-images.githubusercontent.com/31966604/151645923-69d6bb25-a441-41fb-81ac-08612d562be4.jpg)
 
 ![Picture4](https://user-images.githubusercontent.com/31966604/151645929-05151097-8d25-4654-ac16-972cc2877c38.jpg)
