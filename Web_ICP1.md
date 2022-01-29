@@ -34,4 +34,7 @@ Syncing them to remote repository
 5. Readme file
 ![readme](https://user-images.githubusercontent.com/31966604/151645946-7de67e32-5716-4357-aab3-9e79671d6276.JPG)
 
+6. Wiki
+![Wiki](https://user-images.githubusercontent.com/31966604/151646281-66ab4e28-a96c-4082-93a1-bd5f70fd5731.JPG)
+Explanation:
 
