@@ -75,7 +75,7 @@ Pull Request successfully merged
 
 ![Picture16](https://user-images.githubusercontent.com/31966604/151646698-43c732a4-6e32-4ab9-9817-67feea48b883.jpg)
 
-Description:
+Description: We have pushed to a branch in a repository on GitHub using PULL REQUEST.  We have created in main branch and merged in to First branch.
 
 9. Sync both local repositories with the source and documentation folders with the remote repository
 
